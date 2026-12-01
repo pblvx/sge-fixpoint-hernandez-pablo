@@ -1,0 +1,12 @@
+{
+  "name": "SGE 0491 Odoo 19",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "moby": false
+    }
+  },
+  "forwardPorts": [8069],
+  "postCreateCommand": "bash scripts/preparar.sh",
+  "postStartCommand": "docker compose up -d"
+}
